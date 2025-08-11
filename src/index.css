@@ -1,0 +1,48 @@
+/* ./src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "Inconsolata";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400 800;
+    src: url("/fonts/Inconsolata-VariableFont_wdth,wght.ttf") format("truetype-variations");
+}
+:root{
+    --title-start-color: #f57261;
+    --title-end-color: #f5ddda;
+    --Neutral-0: hsl(0, 0%, 100%);
+    --Neutral-300: hsl(252, 6%, 83%);
+    --Neutral-500: hsl(245, 15%, 58%);
+    --Neutral-700: hsl(245, 19%, 35%);
+    --Neutral-900: hsl(248, 70%, 10%);
+    --Orange-500: #f57261;
+    --start-color: #f57261;
+    --via-color: #ffffff4f;
+    --text-p-color: rgba(255, 255, 255, 0.5);
+    --border-upload-color: rgba(255, 255, 255, 0.39);
+    --bg-upload-color: rgba(40, 20, 60, 0.4);
+    --bg-upload-icon-color: rgba(40, 20, 60, 1);
+    --upload-text-color: rgba(255, 255, 255, 0.671);
+    --end-color: #ffffff00;
+    --border-color: #f57261;
+    --input-bg-color: #2c2842;
+    --input-border-color: hsl(249, 25%, 25%);
+    --lines-color: linear-gradient(180deg, hsla(0, 0%, 100%, 0.164) 0%, rgba(255, 255, 255, 0));
+}
+*,*::after,*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 62.5%;
+}
+
+body {
+    position: relative;
+    font-family: "Inconsolata", sans-serif; 
+}
+
